@@ -1,0 +1,79 @@
+{
+  "ref": {
+    "video": "ref/original.mp4",
+    "platform": "抖音",
+    "account": "账号名",
+    "publish_date": "2026-01-15",
+    "likes": 128000,
+    "duration_sec": 22.4,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "frames_dir": "ref/frames",
+    "frame_count": 14
+  },
+  "hook": {
+    "text": "前3秒逐字原话，一个字都不要改",
+    "type": "反差式",
+    "type_confidence": "manual",
+    "visual": "画面在做什么：手在撕箱、镜头怼近、逆光",
+    "popup_text": "顶部弹出文字",
+    "sfx": "开场 whoosh 0.2s"
+  },
+  "beats": [
+    { "name": "钩子", "start": 0, "end": 3, "function": "抓停" },
+    { "name": "问题", "start": 3, "end": 8, "function": "共情" },
+    { "name": "转折", "start": 8, "end": 11, "function": "反常识" },
+    { "name": "演示", "start": 11, "end": 18, "function": "证明" },
+    { "name": "CTA", "start": 18, "end": 22.4, "function": "转化" }
+  ],
+  "pacing": {
+    "avg_shot_sec": 1.6,
+    "speech_rate_cpm": 268,
+    "cut_on_beat": true,
+    "speed_ramp": "11-13s 有 1.5x 加速"
+  },
+  "visual": {
+    "shot_sizes": ["近", "特写", "中", "特写·慢放", "中"],
+    "lighting": "侧逆光，高窗光柱",
+    "color_temp": "偏冷 5000K",
+    "background": "车间货架虚化",
+    "overlays": ["底部字幕条", "0-3s 大字号钩子贴纸"],
+    "style_notes": "真实工业感，不磨皮，轻微颗粒"
+  },
+  "audio": {
+    "bgm": "低鼓点电子，无明显旋律",
+    "bpm": 110,
+    "sfx_points": [
+      { "t": 0.2, "type": "whoosh" },
+      { "t": 8.1, "type": "impact" },
+      { "t": 18.0, "type": "riser" }
+    ],
+    "voice_processing": "轻压缩，无混响"
+  },
+  "copy": {
+    "lines": ["逐句文案第一句", "第二句"],
+    "segments": [
+      { "start": 0.0, "end": 2.8, "text": "逐句文案第一句" }
+    ],
+    "full_text": "完整口播文本",
+    "line_len_avg": 11.5,
+    "sentence_style": "短句为主，疑问句 2 / 祈使句 1"
+  },
+  "density": {
+    "points_per_5s": 1.4,
+    "removable_sections": ["6-8s 有一段重复铺垫，可删"]
+  },
+  "conversion": {
+    "cta": "要尺寸评论区发尺寸",
+    "cta_position": "18-22s 口播 + 底部字幕",
+    "pinned_comment": "评论区置顶话术",
+    "series_hook": "下期讲 XX"
+  },
+  "replicate_params": {
+    "hook_sec": 3,
+    "total_sec": 22.4,
+    "shot_count": 14,
+    "beats_ratio": [0.134, 0.223, 0.134, 0.313, 0.196]
+  },
+  "unknown": []
+}

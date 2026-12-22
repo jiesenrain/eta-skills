@@ -1,0 +1,11 @@
+{
+  "source": "https://clawhub.ai/bingze00000/skills/ecommerce-analyzer",
+  "slug": "ecommerce-analyzer",
+  "version": "1.0.0",
+  "installedAt": "2026-12-01T16:13:34.1681346+08:00",
+  "author": "bingze00000",
+  "downloadApi": "https://clawhub.ai/api/v1/download?slug=ecommerce-analyzer&owner=bingze00000",
+  "license": "MIT-0",
+  "sha256": "670E5E212FEF164E7617DDFEC298841CAFCFBD14306884FFB62E33D2DD68B594",
+  "pricing": "paid 39 CNY (page)"
+}
