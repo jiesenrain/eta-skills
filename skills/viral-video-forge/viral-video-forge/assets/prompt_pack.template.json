@@ -1,0 +1,48 @@
+{
+  "title": "选题标题",
+  "duration_sec": 22,
+  "aspect": "9:16",
+  "resolution": "1080x1920",
+  "style": "工厂车间，午后侧逆光，冷灰调，轻微颗粒",
+  "source_shotlist": "shotlist.json",
+  "shots": [
+    {
+      "shot_no": "1",
+      "provider": "seedance",
+      "model": "seedance-2.0-pro",
+      "mode": "text2video",
+      "prompt_zh": "近景。手伸进画面抓起纸箱，两指用力一撕，纸板纤维在慢放中分开；侧逆光从右后方打来。竖屏 9:16，主体居中偏下，顶部 15% 留字幕位。风格：工厂车间，午后侧逆光，冷灰调。固定机位。时长 3s。",
+      "prompt_en": "Medium close-up. A hand enters frame, grabs a corrugated cardboard box and tears it open with two fingers, cardboard fibers separating in slow motion; hard side-backlight from the right. 9:16 vertical composition, subject centered in the lower third, top 15% kept clean for captions. Visual style: factory workshop, afternoon side-backlight, cool grey grade, slight grain. static camera, 35mm lens, natural motion.",
+      "negative": "blurry, lowres, watermark, text artifacts, extra fingers, deformed face, jump cut artifacts",
+      "duration": 3.0,
+      "aspect": "9:16",
+      "refs": [],
+      "params": {
+        "generate_audio": true,
+        "camera_control": "固定",
+        "onscreen_text": true
+      },
+      "line": "都以为这箱子只是厚，其实它中间还有一层",
+      "caption": "都以为只是厚"
+    },
+    {
+      "shot_no": "2",
+      "provider": "kling",
+      "model": "kling-v2-6",
+      "mode": "image2video",
+      "prompt_zh": "特写。镜头怼到撕开的截面，能看见五层瓦楞结构。竖屏 9:16。推镜。时长 4s。",
+      "prompt_en": "Extreme close-up. Camera pushes into the torn cross-section, revealing five-layer corrugated structure. 9:16 vertical, slow push in, 50mm macro, shallow depth of field.",
+      "negative": "blurry, lowres, watermark, text artifacts",
+      "duration": 4.0,
+      "aspect": "9:16",
+      "refs": ["assets/first_frame_2.png"],
+      "params": {
+        "generate_audio": false,
+        "camera_control": "推",
+        "onscreen_text": false
+      },
+      "line": "五层 AB 楞，中间这层才是抗压的关键",
+      "caption": "五层AB楞"
+    }
+  ]
+}
